@@ -1,0 +1,6 @@
+*.vvp
+*.vcd
+*.csv
+*.log
+__pycache__/
+venv/
